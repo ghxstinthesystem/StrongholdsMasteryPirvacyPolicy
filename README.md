@@ -2,7 +2,7 @@
 
 **Effective Date:** 3 November 2023
 
-**Last Updated:** 8 October 2026 (evening: automatic deletion after leaving a server)
+**Last Updated:** 10 November 2026 (/check renamed /bancheck, /lastseen added, StrongholdInfo no longer used)
 
 This policy explains how the Strongholds Mastery Discord bot (in some servers
 shown as "Stronghold Mastery") collects, uses and protects personal data, and
@@ -52,9 +52,9 @@ identities, not Discord accounts, but they can still identify a player.
 
 - **Ban tracking:** in-game names, whether the account appears to be banned,
   the date a ban was first detected, and similar status fields. Names are added
-  when someone uses `/check`, and also from our own radar service, which shares
+  when someone uses `/bancheck`, and also from our own radar service, which shares
   with this bot the in-game names (with a "last seen" date) that appear in the
-  game's public world data. Tracked names are checked regularly against the
+  game's public world data. `/lastseen` shows that date. Tracked names are checked regularly against the
   game's public player-name search.
 - **Hall of Heroes data:** player names, worlds and rankings from the game's
   public Hall of Heroes pages, refreshed automatically, used by `/whois` and
@@ -128,9 +128,6 @@ We do not sell personal data. We share it only:
 - **With the game's public services**, when the bot looks up in-game names on
   the official Stronghold Kingdoms website (player-name search and Hall of
   Heroes).
-- **With StrongholdInfo** (api.strongholdinfo.com), an independent Stronghold
-  Kingdoms statistics service. When you use `/activity` or `/activity_house`,
-  the player or house name you enter is sent to it.
 - **With MyMemory** (api.mymemory.translated.net, operated by Translated srl,
   Italy). If a server administrator sets up translation mirroring, the text of
   messages the bot can read in a mirrored channel is sent to MyMemory for
@@ -149,7 +146,7 @@ We do not sell personal data. We share it only:
 The bot's data is stored in Germany, in the European Economic Area. The UK
 recognises the EEA as giving adequate protection for personal data, so no
 extra safeguards are needed for this transfer. Translation requests go to
-MyMemory in Italy, which is also in the EEA. Discord, PayPal and StrongholdInfo
+MyMemory in Italy, which is also in the EEA. Discord and PayPal
 may process data in other countries, including the United States, under their
 own policies.
 
