@@ -2,7 +2,7 @@
 
 **Effective Date:** 3 November 2023
 
-**Last Updated:** 10 November 2026 (/check renamed /bancheck, /lastseen added, StrongholdInfo no longer used)
+**Last Updated:** 30 November 2026 (banned and vacation lists shared with Strongholds Sentinel)
 
 This policy explains how the Strongholds Mastery Discord bot (in some servers
 shown as "Stronghold Mastery") collects, uses and protects personal data, and
@@ -55,13 +55,16 @@ identities, not Discord accounts, but they can still identify a player.
   when someone uses `/bancheck`, and also from our own radar service, which shares
   with this bot the in-game names (with a "last seen" date) that appear in the
   game's public world data. `/lastseen` shows that date. Tracked names are checked regularly against the
-  game's public player-name search.
+  game's public player-name search. The names currently tracked as banned are shared with our radar
+  service, Strongholds Sentinel (see section 5).
 - **Hall of Heroes data:** player names, worlds and rankings from the game's
   public Hall of Heroes pages, refreshed automatically, used by `/whois` and
   related commands.
 - **Feature entries:** vacation records (in-game name, server, year, status,
   end date and number of vacations used), player notes, peace, sworded and
-  auto-ID lists, alliance boards and card-tracker statistics.
+  auto-ID lists, alliance boards and card-tracker statistics. The names on each
+  server's current vacation list are shared with Strongholds Sentinel (see
+  section 5).
 
 ### Other
 
@@ -125,6 +128,15 @@ We do not sell personal data. We share it only:
 - **With Discord**, because the bot runs on Discord's platform. Discord is an
   independent controller of the data it holds; see
   [Discord's Privacy Policy](https://discord.com/privacy).
+- **With Strongholds Sentinel**, our paid radar service, which we also run.
+  About once an hour Mastery sends it two lists: the in-game names Mastery's
+  ban tracking currently shows as banned, with the date the ban was first
+  detected, and the in-game names on each server's `/vac` list, with that
+  server's game world and Discord server ID. Sentinel uses the lists to show
+  its own users whether a player is on Mastery's banned list and to choose
+  which players' vacation status it checks. Each update replaces the previous
+  one in full, and Sentinel stops using a list that has not been updated for
+  48 hours. No Discord usernames, notes or other lists are sent.
 - **With the game's public services**, when the bot looks up in-game names on
   the official Stronghold Kingdoms website (player-name search and Hall of
   Heroes).
